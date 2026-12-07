@@ -1,0 +1,2 @@
+hold	config/note.md	approval=none
+write	config/note.md	approval=owner:T4

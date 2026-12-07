@@ -1,0 +1,6 @@
+date	file	change	owner_approval_id	sha256
+2026-12-05	sample-config/01-approvals.md	created (synthetic)	owner:T1	a7b6cb0e002c71dc401519fce90dc7abbc581e4d94aa37ef26453dee0fe0cfdd
+2026-12-05	sample-config/02-dictionary.md	created (synthetic)	owner:T1	a018cc76e2b3a9c68b2affee8871fb0671831dfed40463b9847552527b7f5ebf
+2026-12-05	sample-config/03-limits.md	created (synthetic)	owner:T1	e0b8e69d1b692fe7c299271496772169c09d534f73999b30ec92372bcb70a08d
+2026-12-05	sample-config/04-logging.md	created (synthetic)	owner:T1	f783cf59646392f5d8ada12d383dbca018e7a11de9daef07cf242e1118054f24
+2026-12-05	sample-config/05-scope.md	created (synthetic)	owner:T1	daa44094eb8de9f1fbe48b7d66140c3ef6841190a94fd7014e67931a9a748af3
