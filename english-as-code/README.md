@@ -14,4 +14,6 @@
 python3 lint_prompt.py prompt.md       # clean
 python3 lint_prompt.py prompt-bad.md   # 3 kinds of issue: undefined term, negations in DO, unsourced wall
 ```
+Exit codes: 0 clean, 1 issues found, 2 bad input (no file, missing file, or no `## DO` / `## WALLS` section to check).
+`must-fail/` holds a prompt with a mis-cased `## Do` heading that the lint must flag.
 Principle: what a bot says about itself is testimony; what it does, checked against disk and logs, is the evidence.

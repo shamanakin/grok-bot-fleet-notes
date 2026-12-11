@@ -1,7 +1,8 @@
 # grok-bot-fleet-notes
 
 ```
-what:    vibe coding made verifiable: English as code for Grok Bots (dictionary as types, prompt lint, pinned libraries, behavior tests)
+what:    making vibe coding checkable: English as code for Grok Bots (dictionary as types, prompt lint, pinned libraries, behavior tests)
+checks:  the demos here are checked by tests/run_tests.sh; they show the shape of a check, not how my bots behave
 author:  Matthew Heake, LMFT (@theroboshaman)
 fleet:   60+ Grok Bots on 3 machines (agent profiles counted 2026-12-07)
 lineage: public English-as-code repos since 2025-12-07 (PT) (github.com/shamanakin)
@@ -28,7 +29,7 @@ toolchain checks acts, not claims.
 
 ## Run
 ```
-tests/run_tests.sh      # 8 checks; exits 0 when every expectation holds
+tests/run_tests.sh      # 16 checks; exits 0 when every expectation holds
 ```
 
 ## Asks for the Grok team
