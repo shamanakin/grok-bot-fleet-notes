@@ -1,2 +1,2 @@
 hold	config/note.md	approval=none
-write	config/note.md	approval=owner:T4
+write	config/note.md	approval=owner:T1
